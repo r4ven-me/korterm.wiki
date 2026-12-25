@@ -1,24 +1,38 @@
 # KorTerm wiki
 
-KorTerm is a terminal emulator for Linux with GPU rendering, profiles and themes.
-It uses `alacritty_terminal` for the terminal state and GTK 4 with OpenGL for the window.
-It fits into Cinnamon and stays fast on large output. The default theme is Kornord Dark.
+<img src="media/Korterm-logo.png" alt="KorTerm" width="120">
 
-## Pages
+KorTerm is a Linux terminal emulator with GPU rendering, tabs, split panes, and profiles.
+The default colour scheme is Kornord Dark.
 
-- [Installation](Installation): packages, release files and building from source.
-- [Features](Features): tabs, split panes, selection, scrollback, search and window behaviour.
-- [Configuration](Configuration): `config.yaml`, profiles, fonts and all settings keys.
-- [Themes](Themes): built-in themes, user themes and colour editing.
-- [Plugins](Plugins): optional features, off by default.
-  - [SSH hosts](Plugin-SSH-Hosts), [Quick commands](Plugin-Quick-Commands), [Session recording](Plugin-Session-Recording)
-  - [AI assistant](Plugin-AI-Assistant), [AI privacy and upgrade](Plugin-AI-Privacy-and-Upgrade)
-- [Development](Development): build, checks and crate layout.
+![KorTerm workspace in Kornord Dark](media/workspace-kornord-dark.jpeg)
+
+## Get started
+
+1. [Install KorTerm](Installation) from a signed package, a release file, or source.
+2. [Learn the workspace shortcuts](Features) for tabs, split panes, and scrollback search.
+3. Open **Preferences** from the terminal's right-click menu to customise your [profile](Configuration) and [colour scheme](Themes).
+
+## Optional plugins
+
+[Enable plugins](Plugins) in **Preferences > Plugins**. They are all off by default.
+
+- [SSH hosts](Plugin-SSH-Hosts): organise your connections in a side panel.
+- [Quick commands](Plugin-Quick-Commands): keep recurring commands close at hand.
+- [Session recording](Plugin-Session-Recording): record terminal output and play it back in a read-only tab.
+- [AI assistant](Plugin-AI-Assistant): use one current conversation across tabs and panes. Read [AI privacy and upgrade](Plugin-AI-Privacy-and-Upgrade) before sending data to a provider.
+
+## Development
+
+See [Development](Development) for build commands, checks, and crate layout.
 
 ## Links
 
+- Website: [korterm.r4ven.me](https://korterm.r4ven.me)
 - Source: [git.r4ven.me/apps/korterm](https://git.r4ven.me/apps/korterm) · Mirror: [github.com/r4ven-me/korterm](https://github.com/r4ven-me/korterm)
 - Packages: [pkgs.r4ven.me](https://pkgs.r4ven.me) · [GitHub Releases](https://github.com/r4ven-me/korterm/releases)
+- Updates channel (Telegram): [@r4ven_me_korterm](https://t.me/r4ven_me_korterm) · Chat: [@r4ven_me_chat](https://t.me/r4ven_me_chat)
+- Full walkthrough: [English](https://r4ven.me/en/software/korterm-gpu-terminal-na-rust-dlya-linux-s-bystrymi-komandami-ssh-menedzherom-i-ai-integratsiey/) · [Russian](https://r4ven.me/software/korterm-gpu-terminal-na-rust-dlya-linux-s-bystrymi-komandami-ssh-menedzherom-i-ai-integratsiey/)
 - Changes: [CHANGELOG.md](https://git.r4ven.me/apps/korterm/src/branch/main/CHANGELOG.md)
 - Security reports: [SECURITY.md](https://git.r4ven.me/apps/korterm/src/branch/main/SECURITY.md). Do not open a public issue for them.
 
